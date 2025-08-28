@@ -1,15 +1,18 @@
 package ru.netology;
 
-import ru.netology.account.model.CreditAccount;
-import ru.netology.account.model.SimpleAccount;
+import ru.netology.account.CreditAccount;
+import ru.netology.account.SimpleAccount;
+import ru.netology.logging.Logger;
+import ru.netology.logging.SimpleLogger;
+import ru.netology.logging.SmartLogger;
 
 public class Main {
     public static void main(String[] args) {
         demoSimpleAccount();
         demoCreditAccount();
         demoTransfer();
+        demoLoggers();
     }
-
 
     private static void demoSimpleAccount() {
         System.out.println("\n=== SimpleAccount Operations ===");
@@ -58,5 +61,16 @@ public class Main {
                 creditAccount.transfer(simpleAccount, 500));
         System.out.println("SimpleAccount balance: " + simpleAccount.getBalance());
         System.out.println("CreditAccount balance: " + creditAccount.getBalance());
+    }
+
+    private static void demoLoggers() {
+        System.out.println("\n=== Loggers Demo ===");
+        Logger l1 = new SimpleLogger();
+        Logger l2 = new SmartLogger();
+
+        l1.log("Старт приложения");
+        l2.log("Init done");
+        l2.log("error: что-то пошло не так");
+        l2.log("All good again");
     }
 }

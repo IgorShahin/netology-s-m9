@@ -1,4 +1,4 @@
-package ru.netology.account.model;
+package ru.netology.account;
 
 public class SimpleAccount extends Account {
     public SimpleAccount(long initialBalance) {

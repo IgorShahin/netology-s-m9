@@ -1,4 +1,4 @@
-package ru.netology.account.model;
+package ru.netology.account;
 
 public class CreditAccount extends Account {
     private final long creditLimit;
@@ -34,9 +34,5 @@ public class CreditAccount extends Account {
 
         balance -= amount;
         return true;
-    }
-
-    public long getCreditLimit() {
-        return creditLimit;
     }
 }

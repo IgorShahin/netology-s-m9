@@ -1,4 +1,4 @@
-package ru.netology.account.model;
+package ru.netology.account;
 
 public abstract class Account {
     protected long balance;
